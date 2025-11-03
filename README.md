@@ -1,12 +1,31 @@
-# React + Vite
+# 📰 Newsify
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Newsify** is a modern React-based news application that fetches and displays the latest news articles from multiple categories such as Business, Entertainment, General, Health, Science, Sports, and Technology.  
+Built with a clean and responsive UI using **React**, **Tailwind CSS**, and a **News API** integration.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🗞️ Real-time news from various categories  
+- 🔍 Search functionality to find specific news topics  
+- 🌙 Light/Dark mode toggle for better readability  
+- 📱 Responsive design (mobile, tablet, desktop)  
+- ⚡ Fast loading using React hooks and modular components  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧩 Tech Stack
+
+- **React.js** – Frontend framework  
+- **Tailwind CSS** – Styling  
+- **Axios / Fetch API** – Data fetching  
+- **React Router DOM** – Routing between categories  
+- **GitHub Pages** – Deployment  
+
+---
+
+
+
+
+<img width="1062" height="900" alt="image" src="https://github.com/user-attachments/assets/11e6b572-2f18-4c9c-87a7-60902f5c4089" />
